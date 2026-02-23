@@ -78,3 +78,8 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 pg_dump -cC --inserts -U freecodecamp universe > universe.sql
 git remote add origin https://github.com/benbasty/fcc-celestialbodies-universedb.git
 git add .
+git commit -m "first commit"
+git push -u origin main
+git push
+git branch -M main
+git push -u origin main
